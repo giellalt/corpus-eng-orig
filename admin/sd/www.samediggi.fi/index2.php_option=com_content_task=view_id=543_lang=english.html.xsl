@@ -175,7 +175,7 @@
     <xsl:variable name="parallels">
         <parallel_text xml:lang="dan" location=""/>
         <parallel_text xml:lang="eng" location=""/>
-        <parallel_text xml:lang="fin" location="index2.php_option=com_content_task=view_id=543_lang=finnish.html"/>
+        <parallel_text xml:lang="fin" location="index2.php_option=com_content_task=view_id=543_lang=finnish.correct.txt"/>
         <parallel_text xml:lang="fit" location=""/>
         <parallel_text xml:lang="fkv" location=""/>
         <parallel_text xml:lang="ger" location=""/>
@@ -186,10 +186,10 @@
         <parallel_text xml:lang="nob" location=""/>
         <parallel_text xml:lang="rus" location=""/>
         <parallel_text xml:lang="sma" location=""/>
-        <parallel_text xml:lang="sme" location="index2.php_option=com_content_task=view_id=543_lang=davvi.html"/>
+        <parallel_text xml:lang="sme" location="index2.php_option=com_content_task=view_id=543_lang=davvi.correct.txt"/>
         <parallel_text xml:lang="smj" location=""/>
-        <parallel_text xml:lang="smn" location="index2.php_option=com_content_task=view_id=543_lang=anaras.html"/>
-        <parallel_text xml:lang="sms" location="index2.php_option=com_content_task=view_id=543_lang=nuortta.html"/>
+        <parallel_text xml:lang="smn" location="index2.php_option=com_content_task=view_id=543_lang=anaras.correct.txt"/>
+        <parallel_text xml:lang="sms" location="index2.php_option=com_content_task=view_id=543_lang=nuortta.correct.txt"/>
         <parallel_text xml:lang="swe" location=""/>
     </xsl:variable>
 
